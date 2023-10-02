@@ -1,6 +1,6 @@
 # BUSINESS PLAN 
 ## Company Name: 
-MedConnect
+MEDCONNECT 
 ## Long-Term Vision Statement 
 
 The inception of MedConnect was born out of our collective frustration with the inefficiencies and fragmentation that plague the healthcare system. This frustration reached its peak during our time as students in the CS230 class at Cal State East Bay-Hayward. Here, we uncovered the immense potential of technology in addressing the systemic issues in healthcare communication and collaboration.
