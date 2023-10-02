@@ -24,25 +24,25 @@ In essence, MedConnect isn't just about envisioning a better healthcare future; 
 ## External opportunities that exist
 MedConnect stands on the cusp of a healthcare revolution, with innovation coursing through its veins. As we embark on this transformative journey, let's not only recognize but harness the external opportunities that have the potential to propel us to greater heights. In this essay, we'll explore these opportunities, mindful of the synergy between technology, strategic vision, and our overarching mission.
 
-Strategic Partnerships with Healthcare Titans - Mayo Clinic:
-Imagine the impact of a collaboration with [Mayo Clinic](https://www.mayoclinic.org/), an emblem of healthcare excellence. Partnering with Mayo Clinic would not only grant us access to a treasure trove of medical expertise but also unlock a world of research resources and patient data. This partnership is not just about data; it's about enhancing medical outcomes through data-driven collaboration. It's about taking healthcare to the next level. [Mayo Clinic](https://www.mayoclinic.org/)
+Strategic Partnerships with Healthcare Titans - [Mayo Clinic](https://www.mayoclinic.org/):
+Imagine the impact of a collaboration with [Mayo Clinic](https://www.mayoclinic.org/), an emblem of healthcare excellence. Partnering with Mayo Clinic would not only grant us access to a treasure trove of medical expertise but also unlock a world of research resources and patient data. This partnership is not just about data; it's about enhancing medical outcomes through data-driven collaboration. It's about taking healthcare to the next level. 
 
-Venture Capital Funding - Sequoia Capital:
-In the dynamic healthcare technology landscape, securing venture capital (VC) funding is akin to adding fuel to the MedConnect engine. Consider firms like [Sequoia Capital](https://www.sequoiacap.com/), renowned for their foresight in healthcare and technology investments. Sequoia's history of nurturing transformative startups aligns seamlessly with our journey. Our unique blend of human computing and healthcare innovation resonates with their portfolio, making Sequoia an ideal VC partner. [Sequoia Capital ](https://www.sequoiacap.com/)
+Venture Capital Funding - [Sequoia Capital ](https://www.sequoiacap.com/):
+In the dynamic healthcare technology landscape, securing venture capital (VC) funding is akin to adding fuel to the MedConnect engine. Consider firms like [Sequoia Capital](https://www.sequoiacap.com/), renowned for their foresight in healthcare and technology investments. Sequoia's history of nurturing transformative startups aligns seamlessly with our journey. Our unique blend of human computing and healthcare innovation resonates with their portfolio, making Sequoia an ideal VC partner.
 
-Healthcare Conferences - HIMSS Conference:
-MedConnect's global presence can be catapulted through active participation in healthcare conferences and trade meetings. The Healthcare Information and Management Systems Society (HIMSS) Conference, a beacon of healthcare innovation, beckons. By showcasing our platform at HIMSS, we not only put ourselves on the global map but also open doors to invaluable collaboration and investment opportunities. [HIMSS Conference](https://www.himss.org/)
+Healthcare Conferences - [HIMSS Conference](https://www.himss.org/):
+MedConnect's global presence can be catapulted through active participation in healthcare conferences and trade meetings. [The Healthcare Information and Management Systems Society (HIMSS) Conference](https://www.himss.org/), a beacon of healthcare innovation, beckons. By showcasing our platform at HIMSS, we not only put ourselves on the global map but also open doors to invaluable collaboration and investment opportunities.
 
-Collaborative Development with Tech Titans - Apple:
-Imagine the possibilities of joining forces with tech giant [Apple](https://www.apple.com/), celebrated for its pioneering wearables and unwavering commitment to health technology. Together, we could forge integrated healthcare solutions that seamlessly connect individuals with their health data. The synergy between our platform and Apple's innovative products has the potential to redefine personalized healthcare. It's not just a partnership; it's a healthcare revolution waiting to happen. [Apple](https://www.apple.com/)
+Collaborative Development with Tech Titans - [Apple](https://www.apple.com/):
+Imagine the possibilities of joining forces with tech giant [Apple](https://www.apple.com/), celebrated for its pioneering wearables and unwavering commitment to health technology. Together, we could forge integrated healthcare solutions that seamlessly connect individuals with their health data. The synergy between our platform and Apple's innovative products has the potential to redefine personalized healthcare. It's not just a partnership; it's a healthcare revolution waiting to happen. 
 
 Government Grants and Funding Programs:
 Governments worldwide understand the pivotal role of healthcare innovation. MedConnect can tap into government grants and funding programs, particularly those focusing on healthcare technology and data security. In the United States, programs such as [the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR)](https://www.sbir.gov/about) beckon, offering substantial support to startups aligned with governmental priorities.
 
-Collaborative Marketing - Fitbit:
+Collaborative Marketing - [Fitbit](https://www.fitbit.com/global/us/home):
 Picture the impact of collaborating with fitness giants like [Fitbit](https://www.fitbit.com/global/us/home). Together, we can vividly demonstrate how personalized healthcare complements fitness goals. Co-marketing campaigns can shine a spotlight on our platform's value, reaching a wider audience, and igniting interest and engagement. This collaboration isn't just about marketing; it's about empowering individuals to take charge of their health. 
 
-Hackathons and Innovation Challenges - MIT Hacking Medicine:
+Hackathons and Innovation Challenges - [MIT Hacking Medicine](https://hackingmedicine.mit.edu/):
 Innovation knows no boundaries, and hackathons and innovation challenges are fertile grounds for groundbreaking ideas. Engaging with organizations like [MIT Hacking Medicine](https://hackingmedicine.mit.edu/) can infuse a culture of innovation within MedConnect. Collaborating with diverse talent pools can yield ingenious solutions, pushing the boundaries of what's possible. This collaboration isn't just about innovation; it's about shaping the future of healthcare. 
 
 In essence, MedConnect's journey is illuminated by these external opportunities, each a beacon of growth, innovation, and impact. As we navigate this path, strategic utilization of these opportunities becomes paramount. Through this synergy of technology, strategic vision, and our unwavering commitment to a healthier future, we not only achieve our mission but also revolutionize the healthcare landscape—one partnership at a time.
