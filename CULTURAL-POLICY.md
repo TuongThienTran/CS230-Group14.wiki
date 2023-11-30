@@ -16,9 +16,9 @@ Responsibility is a fundamental pillar of MedConnect's identity. We want to be k
 ### 5. Lifelong learning
 Continuous learning is integral to our culture. We want to be associated with a thirst for knowledge and personal growth. MedConnect encourages employees to expand their skills and knowledge continuously. This core value of learning is not just about individual development but also contributes to our collective ability to adapt and excel in an ever-evolving healthcare landscape. We value the lessons learned from both successes and failures, viewing them as opportunities for growth and improvement.
 
-## B.Motivation
+## B. Motivation
 At MedConnect, our motivation is deeply rooted in a profound love for making a tangible and positive impact on the world. We are passionate about the transformative potential of healthcare technology, and we wholeheartedly embrace the opportunity to enhance the lives of individuals. What drives us is the belief that through our innovative solutions and unwavering commitment, we can revolutionize the healthcare industry for the better. We are fueled by the prospect of empowering people to take control of their health, make informed decisions, and enjoy a higher quality of life.
 
 However, it's not just love that motivates us; it's also the fear of falling short of our potential. We fear becoming complacent, stagnant, or missing out on opportunities to lead in the healthcare technology sector. We are driven by the constant desire to push the boundaries of what's possible, the fear of not meeting the high ethical standards we've set for ourselves, and the concern of not being at the forefront of innovation in healthcare. Our motivation comes from the fear of missed opportunities to contribute to the greater good and improve the healthcare experiences of individuals worldwide.
-## C.Summary
+## C. Summary
 `**"Empathy, Innovation, Collaboration, Responsibility, Lifelong Learning"**`
