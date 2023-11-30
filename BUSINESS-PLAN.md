@@ -49,6 +49,7 @@ In essence, MedConnect's journey is illuminated by these external opportunities,
 # Teams 
 
 I am Tuong Tran, MedConnect's Chief Information Security Officer (CISO), with over two decades of dedicated experience in the realm of cybersecurity. My journey began with a deep fascination for computer systems and vulnerabilities, leading to a degree in Computer Science specializing in Information Security. With hands-on expertise in network security, cryptography, and ethical hacking, I have held leadership positions in cybersecurity for government agencies and private-sector organizations. Now at MedConnect, I am committed to ensuring the highest levels of data security and privacy on our platform. My vision is to establish MedConnect as a cybersecurity leader in healthcare technology, fostering a culture of security, and maintaining the highest standards to protect our users' data.
+![home-img](https://github.com/TuongThienTran/CS230-Group14/assets/89541727/80202772-50e7-4e61-a95c-b2301ec6a12f)
 
 # Strategy
 ## Case Study: HealthLink, Inc. 
